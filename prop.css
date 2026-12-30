@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 10%;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    color: black;
+    background:url("./Image/h1.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 1.5rem 9%;
+    background-color: silver;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 2.5rem;
+    color: darkcyan;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.5s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.3rem;
+}
+.navbar a {
+    color: darkcyan;
+}
+nav a {
+    font-size: 1.7rem;
+    color: #fff8ed;
+    margin-left: 4rem;
+    transition: 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5rem;
+    min-height: 100vh;
+}
+
+.home .home-content {
+    width: 55%;
+    color: #fff8ed;
+    font-size: 1.6rem;
+    line-height: 1.5;
+}
+
+.home-content h1 {
+    font-size: 4rem;
+    color: #fff3df;
+}
+
+
+.photo {
+    width: 40%;
+    max-width: 450px;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 2rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 1rem 3rem;
+    font-size: 1.7rem;
+    color: black;
+    background-color: whitesmoke;
+    border-radius: 4rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+    letter-spacing: 0.1rem;
+    font-weight: 500;
+}
+
+
+@keyframes cursor {
+    to {
+        border-left: 3px solid #d2a679;
+    }
+}
+
+.footer {
+    background-color: black;
+    padding: 3rem 9%;
+    text-align: center;
+    border-top: 2px solid whitesmoke;
+}
+
+.footer-social a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 4.5rem;
+    height: 4.5rem;
+    border: 2px solid #f5e6cc;
+    border-radius: 50%;
+    color: #fff8ed;
+    font-size: 2rem;
+    transition: 0.3s ease;
+}
+.copyright {
+    font-size: 1.3rem;
+    color: red;
+    margin-top: 2rem;
+}
+.dev{
+    color: azure;
+}
+

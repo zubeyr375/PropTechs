@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrator Page</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <form action="" method="get">
+        <fieldset>
+            <legend>Administrator Page-Add House</legend>
+            <h3>House Information</h3>
+            <label>House Type</label><br>
+            <select  id="hoseType" name="houseType" required>
+                <option value="">Select House Type</option>
+                <option value="Apartment">Apartment</option>
+                <option value="Villa">Villa</option>
+                <option value="Ground Plus">Ground Plus</option>
+                <option value="Mansion">Mansion</option>
+            </select>
+            <br><br>
+            <label>House Description</label><br>
+            <textarea name="description" rows="5" cols="30"placeholder="Describe the house"></textarea> <br><br>
+
+            <label>Location / City</label><br>
+             <input type="text" id="location" name="location" placeholder="Enter location" required> <br><br>
+
+            <label>Number of Bedrooms</label><br>
+            <input type="number" name="bedrooms" min="0" placeholder="Number of Bedroom" required>
+            <br><br>
+
+            <label>Number of Bathrooms:</label><br>
+            <input type="number" name="bathrooms" min="0" placeholder="Number of Bathroom" required>
+            <br><br>
+
+            <label>House Area in square meter</label><br>
+            <input type="number" name="area" min="10" placeholder="Enter area">
+            <br><br>
+
+            <h3>Price Information</h3>
+
+            <label>House Purpose</label><br>
+            <select name="purpose" required>
+                <option value="">Select Purpose</option>
+                <option value="For Sale">For Sale</option>
+                <option value="For Rent">For Rent</option>
+            </select>
+            <br><br>
+
+            <label>Price in Birr</label><br>
+            <input type="number" id="price"  name="price" min="150" placeholder="Enter price" required><br><br>
+
+            <h3>House Images</h3>
+
+            <label>Upload House Image:</label><br>
+            <input id="houseImage"  type="file" name="houseImage" accept="image/*" required><br><br>
+
+            <label>Contact Phone Number:</label><br>
+            <input type="tel" name="phone" placeholder="09XXXXXXXX" required><br><br>
+
+            <button  class="s" type="button" onclick="addHouse()">Add House</button>
+            <input class="s" type="reset" value="Clear">
+
+        </fieldset>
+
+    </form>
+
+<h2>House Availability Report</h2>
+
+<table border="1" cellpadding="10" cellspacing="0" width="100%">
+    <tr>
+        <th>No</th>
+        <th>House Name</th>
+        <th>Location</th>
+        <th>Status</th>
+        <th>Price</th>
+    </tr>
+
+    <tr>
+        <td>1</td>
+        <td>Apartment</td>
+        <td>Lebu</td>
+        <td>For Rent</td>
+        <td>5,000,000 ETB</td>
+    </tr>
+
+    <tr>
+        <td>2</td>
+        <td>Luxury Villa</td>
+        <td>Bole</td>
+        <td>For Sale</td>
+        <td>8,000,000 ETB</td>
+    </tr>
+
+    <tr>
+        <td>3</td>
+        <td>Modern Apartment</td>
+        <td>Gullele</td>
+        <td>For Rent</td>
+        <td>40,000 ETB / Month</td>
+    </tr>
+
+    <tr>
+        <td>4</td>
+        <td>G+3</td>
+        <td>Gullele</td>
+        <td>Rent and Sale</td>
+        <td>30,000,000 ETB / 150,000 ETB</td>
+    </tr>
+</table>
+
+<br><br>
+
+<h2>House Sales and Rental Summary</h2>
+
+<table border="1" cellpadding="10" cellspacing="0" width="100%">
+    <tr>
+        <th>Category</th>
+        <th>Total Houses</th>
+        <th>Total Amount</th>
+    </tr>
+
+    <tr>
+        <td>Available for Sale</td>
+        <td>2</td>
+        <td>38,000,000 ETB</td>
+    </tr>
+
+    <tr>
+        <td>Available for Rent</td>
+        <td>3</td>
+        <td>195,000 ETB / Month</td>
+    </tr>
+
+    <tr>
+        <td>Total Available Houses</td>
+        <td>4</td>
+        <td>--</td>
+    </tr>
+</table>
+
+<br><br>
+
+<h2>Yearly Sales and Rental Report</h2>
+
+<table border="1" cellpadding="10" cellspacing="0" width="100%">
+    <tr>
+        <th>Year</th>
+        <th>Number of Sales</th>
+        <th>Total Sales Amount</th>
+        <th>Number of Rentals</th>
+        <th>Total Rental Income</th>
+    </tr>
+
+    <tr>
+        <td>2024</td>
+        <td>0</td>
+        <td>0 ETB</td>
+        <td>0</td>
+        <td>0 ETB</td>
+    </tr>
+
+    <tr>
+        <td>2025</td>
+        <td>0</td>
+        <td>0 ETB</td>
+        <td>0</td>
+        <td>0 ETB</td>
+    </tr>
+
+    <tr>
+        <td>2026</td>
+        <td>0</td>
+        <td>0 ETB</td>
+        <td>0</td>
+        <td>0 ETB</td>
+    </tr>
+</table>
+<script>
+function addHouse() {
+    let type = document.getElementById("hoseType").value;
+    let location = document.getElementById("location").value;
+    let price = document.getElementById("price").value;
+    let image = document.getElementById("houseImage").files[0];
+
+    if (type == "" || location == "" || price == "" || !image) {
+        alert("Please fill all fields!");
+        return;
+    }
+
+    let reader = new FileReader();
+
+    reader.onload = function() {
+        let house = {
+            type: type,
+            location: location,
+            price: price,
+            image: reader.result
+        };
+
+        let houses = JSON.parse(localStorage.getItem("houses")) || [];
+
+        houses.push(house);
+
+        localStorage.setItem("houses", JSON.stringify(houses));
+
+        alert("House added successfully!");
+
+        window.location.href = "home.html";
+    };
+
+    reader.readAsDataURL(image);
+}
+</script>
+</body>
+</html>

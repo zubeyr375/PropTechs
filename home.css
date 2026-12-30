@@ -1,0 +1,282 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0) rgba(0, 0, 0, 0)), url("./Image/h1.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: black;
+}
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+
+    padding: 2rem 9%;
+    background-color: skyblue;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 2.5rem;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.2rem;
+}
+
+.logo:hover {
+    color: #003f5c;
+}
+
+nav a {
+    font-size: 1.7rem;
+    color: black;
+    margin-left: 3rem;
+}
+
+nav a:hover {
+    color: white;
+    border-bottom: 2px solid white;
+}
+
+.search-section {
+    width: 100%;
+    padding: 12rem 9% 3rem;
+
+    display: flex;
+    justify-content: center;
+}
+
+.search-box {
+    width: 70%;
+
+    display: flex;
+    align-items: center;
+
+    background: white;
+    padding: 1rem;
+    border: 1px solid skyblue;
+    border-radius: 1rem;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 1.5rem;
+    font-size: 1.6rem;
+    color: black;
+    background: white;
+}
+
+.search-box input::placeholder {
+    color: gray;
+}
+
+.search-box button {
+    padding: 1.5rem 2.5rem;
+    background-color: skyblue;
+    color: black;
+    font-size: 1.6rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.search-box button img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.search-box button:hover {
+    background-color: #3498db;
+    color: white;
+}
+.houses {
+    background-color: transparent;
+    padding: 5rem 9%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 4rem;
+    margin-bottom: 5rem;
+    color: black;
+}
+
+.heading span {
+    color: #3498db;
+}
+
+/* House Boxes */
+
+.house-box {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+
+    margin-bottom: 4rem;
+    padding: 2rem;
+
+    background-color: white;
+    border: 2px solid skyblue;
+    border-radius: 1.5rem;
+}
+
+.house-box:hover {
+    border-color: #3498db;
+}
+
+.house-image {
+    width: 40%;
+    height: 280px;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.house-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+.house-info {
+    flex: 1;
+    color: black;
+}
+
+.house-info h2 {
+    font-size: 2.8rem;
+    color: #1685bd;
+    margin-bottom: 1.5rem;
+}
+
+.house-info p {
+    font-size: 1.6rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+.house-info ul {
+    list-style-position: inside;
+}
+
+.house-info h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #1685bd;
+}
+.house-status {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+
+    padding: 1rem 1.5rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+
+    border-radius: 0.5rem;
+    color: white;
+}
+
+.sale {
+    background-color: red;
+}
+
+.rent {
+    background-color: blue;
+}
+
+.both {
+    background-color: green;
+}
+
+li {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+    padding: 0.5rem;
+    line-height: 1.5;
+}
+.footer {
+    background-color: skyblue;
+    padding: 3rem 9%;
+    text-align: center;
+    border-top: 2px solid #3498db;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-social a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 4.5rem;
+    height: 4.5rem;
+
+    border: 2px solid white;
+    border-radius: 50%;
+}
+
+.footer-social a:hover {
+    background-color: white;
+}
+
+.icon {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.footer-content p {
+    font-size: 1.5rem;
+    color: black;
+    margin: 1rem 0;
+}
+
+.developers span {
+    color: #003f5c;
+    font-weight: bold;
+}
+
+.copyright {
+    font-size: 1.3rem;
+    color: #333;
+    margin-top: 2rem;
+}

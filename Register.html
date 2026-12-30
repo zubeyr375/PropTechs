@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register to PROPTECH</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+        <h2>Welcome to PROPTECH House Rent and Sales </h2>
+        <p>Please fill the Register form to access our page</p>
+
+        <form id="registerForm">
+            <fieldset>
+                <legend>Register your account</legend>
+            <input type="text" id="firstName" placeholder="First Name" required>
+            
+            <input type="text"  id="lastName" placeholder="Last Name" required>
+            
+            <input type="num" id="fayda" placeholder="Fayda Number" required>
+            
+            <input type="tel" id="phone" name="phone" placeholder="09-00-00-00-00" pattern="[0-9]{10}" required>
+            
+            <input type="text" id="username" placeholder="Username" required>
+            
+            <input type="email" id="email" placeholder="Email Address" required>
+
+            
+            <input type="password" id="password"  placeholder="Create Password" required>
+            
+            <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+            
+            <button type="submit" class="popup-btn">Create Account </button>
+        <p class="switch"> Already have an account? <a href="loginpage.html">Login</a> </p>
+            </fieldset>
+        </form>
+        <script>
+
+        let users = [];
+
+document.getElementById("registerForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let firstName = document.getElementById("firstName").value;
+    let lastName = document.getElementById("lastName").value;
+    let fayda = document.getElementById("fayda").value;
+    let phone = document.getElementById("phone").value;
+    let username = document.getElementById("username").value;
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+    let confirmPassword = document.getElementById("confirmPassword").value;
+
+    if (password !== confirmPassword) {
+        alert("Passwords do not match!");
+        return;
+    }
+
+    let user = {
+        firstName,
+        lastName,
+        fayda,
+        phone,
+        username,
+        email,
+        password
+    };
+
+    users.push(user);
+
+    console.log(users);
+
+    alert("Account created successfully!");
+
+    window.location.href = "home.html";
+
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login to home</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+        <h2>Welcome Back!</h2>
+        <p>Login to access houses for rent and sales</p>
+
+        <form onsubmit=" return login()">
+            <fieldset>
+                <legend>LOGIN PAGE</legend>
+            <input type="text" id="username" placeholder="Username" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <a href="#forgot" class="forgot">Forgot Password?</a>
+             <button type="submit" class="popup-btn"> Login </button>
+       <p class="switch"> Don't have an account? <a href="Register.html">Create Account</a> </p>
+         </fieldset>
+         </form>
+         <script>
+            function login(){
+
+                let user = document.getElementById("username").value;
+                let pass = document.getElementById("password").value;
+
+                if(user == "zubeyr" && pass == "1234"){
+                    window.location.href = "home.html";
+                } else if (user == "ruhi" && pass == "4321"){
+                    window.location.href = "administrator.html"
+                } else {
+                    alert("Invalid username or password!");
+                }
+                return false;
+            }
+         </script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 15px;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url("./Image/h1.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    font-family: Arial, sans-serif;
+}
+
+/* HOUSE INFORMATION FORM */
+
+form {
+    width: 650px;
+    max-width: 100%;
+    margin-bottom: 40px;
+}
+
+fieldset {
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 18px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+legend {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0756a5;
+    padding: 0 12px;
+}
+
+h3 {
+    color: #0756a5;
+    margin: 18px 0;
+}
+
+label {
+    font-size: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px 15px;
+    margin: 9px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    background: white;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #087cf0;
+    outline: none;
+    box-shadow: 0 0 7px rgba(0, 123, 255, 0.4);
+}
+
+textarea {
+    resize: vertical;
+}
+
+input.s {
+    width: 48%;
+    padding: 13px;
+    background: linear-gradient(135deg, #087cf0, #004b9b);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input.s:hover {
+    background: #003c80;
+}
+
+h2 {
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    margin: 30px 0 20px;
+    text-shadow: 2px 2px 5px black;
+    width: 100%;
+}
+table {
+    width: 100%;
+    max-width: 1100px;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.95);
+    margin-bottom: 35px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background: #0756a5;
+    color: white;
+    padding: 15px;
+    font-size: 15px;
+}
+
+td {
+    padding: 14px;
+    text-align: center;
+    color: #222;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+tr:nth-child(even) {
+    background: #eaf3ff;
+}
+
+tr:hover {
+    background: #cce3ff;
+}
